@@ -11,6 +11,10 @@ Section Order:
 ### Removed
 -->
 
+### Fixed
+
+- CI: refresh the apt package index before installing system packages (stale index caused 404 errors)
+
 ### Changed
 
 - Minimum required Python version is now 3.11 (`pillow==13.0.0` no longer installs on 3.10); Python 3.10 removed from CI and build
