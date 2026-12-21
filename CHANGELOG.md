@@ -11,6 +11,10 @@ Section Order:
 ### Removed
 -->
 
+### Changed
+
+- Minimum Python is 3.12; 3.11 is dropped from CI and the Windows build uses Python 3.12
+
 ### Fixed
 
 - CI: refresh the apt package index before installing system packages (stale index caused 404 errors)
