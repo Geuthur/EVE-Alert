@@ -137,7 +137,7 @@ repos:
         name: PyUpgrade
         description: Upgrade syntax to newer versions of Python.
         args:
-          - --py310-plus  # Minimum required Python version for EVE-Alert. Update as needed.
+          - --py312-plus  # Minimum required Python version for EVE-Alert. Update as needed.
 
   - repo: https://github.com/pycqa/flake8
     rev: 7.5.0
@@ -175,7 +175,7 @@ repos:
         name: Black
         description: Format Python code.
         args:
-          - --target-version=py310  # Minimum required Python version for EVE-Alert. Update as needed.
+          - --target-version=py312  # Minimum required Python version for EVE-Alert. Update as needed.
 
   - repo: https://github.com/asottile/blacken-docs
     rev: 1.21.0
@@ -186,7 +186,7 @@ repos:
         additional_dependencies:
           - black==25.9.0  # https://github.com/psf/black/releases/latest
         args:
-          - --target-version=py310  # Minimum required Python version for EVE-Alert. Update as needed.
+          - --target-version=py312  # Minimum required Python version for EVE-Alert. Update as needed.
 
   - repo: https://github.com/executablebooks/mdformat
     rev: 1.0.0
@@ -223,7 +223,7 @@ repos:
         name: Pylint
         description: Check for errors and code smells in Python code.
         args:
-          - --py-version=3.10
+          - --py-version=3.12
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
     rev: 0.40.0
